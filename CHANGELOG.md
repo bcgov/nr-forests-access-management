@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.24.2](https://github.com/bcgov/nr-forests-access-management/compare/v2.24.1...v2.24.2) (2026-12-09)
+
+
+### Bug Fixes
+
+* **infra:** pin hashicorp/random provider to 3.9.1 ([#2316](https://github.com/bcgov/nr-forests-access-management/issues/2316)) ([3f50246](https://github.com/bcgov/nr-forests-access-management/commit/3f502467ae88a1e94f54cb922ee8ccdb72df5303))
+
 ## [2.23.0](https://github.com/bcgov/nr-forests-access-management/compare/v2.22.0...v2.23.0) (2026-08-13)
 
 
