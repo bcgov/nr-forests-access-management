@@ -74,8 +74,6 @@ infrastructure/server/github.auto.tfvars
 test_db.db-journal
 server/backend/openapi.json
 
-**.terraform.lock.hcl
-
 # Sonar cloud
 **/.scannerwork/**/*
 
